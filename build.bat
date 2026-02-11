@@ -4,6 +4,10 @@ echo Renderizando sitio en ingles...
 echo ========================================
 cd En
 call quarto render
+if errorlevel 1 (
+  echo Error en ingles!
+  exit /b 1
+)
 cd ..
 
 echo ========================================
@@ -11,6 +15,10 @@ echo Renderizando sitio en espanol...
 echo ========================================
 cd Es
 call quarto render
+if errorlevel 1 (
+  echo Error en Español!
+  exit /b 1
+)
 cd ..
 
 echo ========================================
@@ -18,6 +26,10 @@ echo Renderizando sitio en portugues...
 echo ========================================
 cd Pt
 call quarto render
+if errorlevel 1 (
+  echo Error en ingles!
+  exit /b 1
+)
 cd ..
 
 echo ========================================
