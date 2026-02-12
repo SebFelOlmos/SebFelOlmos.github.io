@@ -1,6 +1,6 @@
 ---
 title: "Juan Sebastián Felipe Olmos Núñez"
-subtitle: "Antropólogo"
+subtitle: "Antropologo"
 format:
   pdf:
     geometry: margin=1.8cm

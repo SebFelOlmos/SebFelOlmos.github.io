@@ -1,11 +1,12 @@
 ---
-title: Publications
+title: Publicaciones
 format: 
   html: 
     page-layout: full
 listing: 
     contents: publications.yml
     type: table
+    sort: "year desc"
     max-description-length: 100
     fields: [title, authors, keywords, year, journal]
     field-display-names: 
