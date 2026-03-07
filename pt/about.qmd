@@ -1,6 +1,6 @@
 ---
 title: "Juan Sebastián Felipe Olmos Núñez"
-subtitle: "Anthropologist"
+subtitle: "Antropologo"
 image: images/profile.jpg
 about: # https://quarto.org/docs/websites/website-about.html
   template: trestles
