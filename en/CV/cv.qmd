@@ -37,13 +37,13 @@ Escola de Artes, Ciências e Humanidades, Universidade de São Paulo, São Paulo
 Universidad Nacional de Colombia, Bogotá, Colombia \\[4pt]
 \end{tabbing}
 
-# Employement History
+# Employment History
 
 \hrule
 \vspace{0.3cm}
 
 \begin{tabbing}
-\hspace{12.5cm} \= \kill
+\hspace{12,5cm}  \= \kill
 \textbf{Technical Assistant, Researcher} \> \textit{Bogotá, Colombia — 2025} \\
 Instituto Geográfico Agustín Codazzi (IGAC) \\
 Research on spatial data modeling and instruction in GIS and spatial modeling courses. \\[4pt]
@@ -58,11 +58,12 @@ Assisted in graduate courses on human ecology
 \hrule
 \vspace{0.3cm}
 
-\textbf{Miembro de SIMBRA} \> \textit{2023 / Today} \\
+\begin{tabbing}
+\hspace{12,5cm} \= \kill
+\textbf{Member} \> \textit{2023 — Present} \\
 SIMBRA \\
-[Research / Academic Discussion / Study Group].
-
-\vspace{0.2cm}
+Research / Academic Discussion / Study Group.
+\end{tabbing}
 
 # Research
 
@@ -104,9 +105,11 @@ SIMBRA \\
 \hrule
 \vspace{0.3cm}
 
-\textbf{[SIMBRA (Simposio Interdisciplinario de Modelos Baseados em Agentes).]} \> \textit{2025} \\
-SIMBRA \\
-Coordination and organization of the Simposio Interdisciplinario de Modelos Baseados em Agentes.
+\begin{tabbing}
+\hspace{17,5cm} \= \kill
+\textbf{SIMBRA (Simposio Interdisciplinario de Modelos Baseados em Agentes)} \> \textit{2025} \\
+Coordination and organization of the Simposio Interdisciplinario de Modelos Baseados em Agentes. \\
+\end{tabbing}
 
 # Fellowships, grants.
 

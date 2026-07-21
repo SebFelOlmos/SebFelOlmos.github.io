@@ -53,16 +53,17 @@ University of São Paulo (USP), programa de Modelado de Sistemas Complejos \\
 Asistencia en el curso de ecología humana.
 \end{tabbing}
 
-# Participación en organizaciones académicas
+# Organizaciones Académicas
 
 \hrule
 \vspace{0.3cm}
 
-\textbf{Miembro de SIMBRA} \> \textit{2023 / Actualidad} \\
+\begin{tabbing}
+\hspace{12,5cm} \= \kill
+\textbf{Member} \> \textit{2023 — Presente} \\
 SIMBRA \\
-[Investigación / Discusión Académica / Grupo de Estudios].
-
-\vspace{0.2cm}
+Investigación / Debate académico / Grupo de Estudos
+\end{tabbing}
 
 # Investigación
 
@@ -104,9 +105,11 @@ SIMBRA \\
 \hrule
 \vspace{0.3cm}
 
-\textbf{[SIMBRA (Simposio Interdisciplinario de Modelos Baseados em Agentes).]} \> \textit{2025} \\
-SIMBRA \\
-Organización y coordinación del primer Simposio Interdisciplinario de Modelos Baseados em Agentes.
+\begin{tabbing}
+\hspace{17,5cm} \= \kill
+\textbf{SIMBRA (Simposio Interdisciplinario de Modelos Baseados em Agentes)} \> \textit{2025} \\
+Coordiación y organización del Simposio Interdisciplinario de Modelos Baseados em Agentes. \\
+\end{tabbing}
 
 # Becas y Subvenciones
 
