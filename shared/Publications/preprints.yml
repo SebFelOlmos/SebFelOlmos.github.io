@@ -11,6 +11,12 @@
 #   categories: [Preprint, Agent-based modeling]
 #   description: Abstract...
 #
-# The [] below means "no preprints right now": delete it when you add the first entry.
+# If the list becomes empty, write [] on its own line (means "no preprints right now").
 
-[]
+- title: "Adapting to Uncertainty: An Agent-Based Model of Territorial Transformation in Response to Sea Level Rise in the City of Cartagena de Indias, Colombia"
+  author: Cristian Cruz-Rodríguez, Juan Sebastián Felipe Olmos Núñez, Juan Arias Pineda, Daniel Villamil, Juan Cuervo, Leonardo Santana, Liliana Perez, Johan Avendaño Arias
+  path: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7505977
+  date: 2026-09-22
+  subtitle: SSRN
+  categories: [Preprint, Agent-based modeling, Climate change, Urban inequality]
+  description: "Rising sea levels represent one of the most pressing threats to coastal cities, leading to land loss, strain on infrastructure and an exacerbation of social vulnerabilities. In this context, understanding how these physical changes reshape the urban fabric is crucial to anticipating emerging inequalities. This study uses an agent-based model (ABM) to examine how projected sea level rise could alter the urban structure and, consequently, socio-spatial disparities in the city of Cartagena, Colombia. The model simulates household choices influenced by socio-economic status, access to infrastructure and land availability across various scenarios of land constraints and urban management. The findings indicate that low- and middle-income households tend to cluster in the remaining urban spaces as land becomes scarcer, leading to higher density and greater inequality. Meanwhile, higher-income households retain their mobility, occupying safer peripheral areas. This results in a fragmented, kaleidoscope-like city, with dense and vulnerable centres and mobile, protected enclaves. The degree of clustering depends on land constraints and management strategies, highlighting the impact of socio-economic status on migration and adaptation. The findings demonstrate how climate change interacts with urban form and social inequality, offering valuable insights for developing equitable adaptation strategies and ensuring access to land, services and protection for all groups in coastal cities of the Global South."

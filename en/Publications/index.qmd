@@ -18,7 +18,7 @@ listing:
     date-format: "YYYY"
     template-params:
       abstract: "Abstract"
-      link: "Publication"
+      link: "Preprint"
       empty: "No preprints at the moment."
 ---
 

@@ -3,7 +3,7 @@ title: "Juan Sebastián Felipe Olmos Núñez"
 subtitle: "Antropólogo"
 format:
   pdf:
-    geometry: margin=1.8cm
+    geometry: [margin=1.8cm, footskip=0.8cm]
     mainfont: "Arial"
     fontsize: 12pt
     colorlinks: true
@@ -20,7 +20,7 @@ project:
 \vspace{0.5cm}
 
 \begin{center}
-\textbf{Junio - 2026}
+\textbf{Diciembre - 2026}
 \end{center}
 
 
@@ -60,7 +60,7 @@ Asistencia en el curso de ecología humana.
 
 \begin{tabbing}
 \hspace{12,5cm} \= \kill
-\textbf{Member} \> \textit{2023 — Presente} \\
+\textbf{Miembro} \> \textit{2023 — Presente} \\
 SIMBRA \\
 Investigación / Debate académico / Grupo de Estudos
 \end{tabbing}
@@ -72,9 +72,11 @@ Investigación / Debate académico / Grupo de Estudos
 
 ## Documentos en Construcción
 
-- **Olmos-Núñez, J.S.F.**; Adams, C.; Sanches, V.; Fagundes, F. (2025). *Preserving agrobiodiversity in traditional socioecological systems: the role of kinship and inheritance systems.* *SocArXiv*. [https://osf.io/preprints/socarxiv/d98hw_v1](https://osf.io/preprints/socarxiv/d98hw_v1)
+- Cruz-Rodríguez, C.; **Olmos-Núñez, J.S.F.**; Arias Pineda, J.; Villamil, D.; Cuervo, J.; Santana, L.; Perez, L.; Avendaño Arias, J. (2026). *Adapting to Uncertainty: An Agent-Based Model of Territorial Transformation in Response to Sea Level Rise in the City of Cartagena de Indias, Colombia.* *SSRN*. doi: [10.2139/ssrn.7505977](https://doi.org/10.2139/ssrn.7505977)
 
 ## Artículos
+
+- **Olmos-Núñez, J.S.F.**; Adams, C.; Hirata Sanches, V.; Fagundes Ferreira, F. (2026). *Agrobiodiversity dynamics in traditional socioecological systems: An agent-based model approach on the role of kinship systems and variety transmission.* *People and Nature, 8*(12), 4343–4355. doi: [10.1002/pan3.70475](https://doi.org/10.1002/pan3.70475)
 
 - **Olmos-Núñez, J. S. F.**; Zambrano, M.; Simón Acosta, P.; Herrera, T.; Restrepo, S. S. (2026). *Cartografías computacionales y mapas corporales.* *Maguaré. 40*(1), 9-13. doi: [10.15446/mag.v40n1.124930](https://doi.org/10.15446/mag.v40n1.124930) 
 
@@ -86,7 +88,13 @@ Investigación / Debate académico / Grupo de Estudos
 
 - **Olmos-Núñez, J.S.F.**; Ramírez, M. (2018). *Electrificando la tradición.* Presentación oral en el *XIII International Congress of the Association for the Study of Popular Music (IASPM)*, San Juan, Puerto Rico.
 
+## Conferencias Invitadas
+
+- **Olmos-Núñez, J.S.F.** (2026). Conferencista invitado en el *Seminário Internacional: Análise de Dados Aplicada ao Comportamento Humano*, Grupo Complexidade e Comportamento Humano (GCCH) y Moveris Educação, en línea.
+
 ## Presentaciones en Conferencias
+
+- **Olmos-Núñez, J.S.F.** (2026). *Emergência e colapso de hierarquias na Amazônia Antiga: uma abordagem computacional na Arqueologia.* Presentación oral en el *V Seminário Fronteiras das Amazônias: Histórias, Culturas e os Desafios da Oralidade e III Seminário Internacional de Fronteiras, Religião e Religiosidades na Pan-Amazônia*, Universidade Federal do Acre, Rio Branco, Brasil.
 
 - **Olmos-Núñez, J.S.F.** (2026) *"Modelagem baseada em agentes uma oportunidade para a antropologia* Presentación Oral en el *I Simposio Interdisciplinario de Modelos Baseados em Agentes*, São Paulo, Brasil.
 
@@ -108,15 +116,15 @@ Investigación / Debate académico / Grupo de Estudos
 \begin{tabbing}
 \hspace{17,5cm} \= \kill
 \textbf{SIMBRA (Simposio Interdisciplinario de Modelos Baseados em Agentes)} \> \textit{2025} \\
-Coordiación y organización del Simposio Interdisciplinario de Modelos Baseados em Agentes. \\
+Coordinación y organización del Simposio Interdisciplinario de Modelos Baseados em Agentes. \\
 \end{tabbing}
 
 # Becas y Subvenciones
 
+\hrule
+\vspace{0.3cm}
+
 ## Becas de estudio
 
 - **Beca de maestría**. Beca concedida por la CAPES en el programa de Modelado de Sistemas Complejos de la Universidade de São Paulo. Proceso 88887.801073/2023-00
-
-
-\hrule
-\vspace{0.3cm}
+- **Beca de doctorado**. Beca concedida por la CAPES en el programa de Arqueología de la Universidade de São Paulo. Proceso 88887.309137/2026-00
