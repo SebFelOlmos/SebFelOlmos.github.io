@@ -1,3 +1,13 @@
 /.quarto/
 
 **/*.quarto_ipynb
+
+# Copied from ..\shared\ by tools\sync.ps1 (edit them in shared\, not here)
+/_common.yml
+/styles.scss
+/custom.css
+/_extensions/
+/images/profile.jpg
+/images/index.png
+/images/index1.png
+/Publications/publications.yml

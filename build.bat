@@ -1,59 +1,60 @@
 @echo off
-echo ========================================
-echo Renderizando sitio en ingles...
-echo ========================================
-cd En
-call quarto render
-if errorlevel 1 (
-  echo Error en ingles!
-  exit /b 1
-)
-cd ..
+setlocal
+cd /d "%~dp0"
 
 echo ========================================
-echo Renderizando sitio en espanol...
+echo 1/4 Copiando archivos compartidos (shared\)...
 echo ========================================
-cd Es
-call quarto render
-if errorlevel 1 (
-  echo Error en Español!
-  exit /b 1
-)
-cd ..
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\sync.ps1
+if errorlevel 1 exit /b 1
 
+echo.
 echo ========================================
-echo Renderizando sitio en portugues...
+echo 2/4 Renderizando los tres idiomas...
 echo ========================================
-cd Pt
-call quarto render
-if errorlevel 1 (
-  echo Error en ingles!
-  exit /b 1
+for %%L in (en es pt) do (
+  echo.
+  echo ---- %%L ----
+  pushd %%L
+  call quarto render
+  if errorlevel 1 (
+    popd
+    echo.
+    echo ERROR al renderizar %%L. La carpeta docs NO se toco.
+    exit /b 1
+  )
+  popd
 )
-cd ..
 
+echo.
 echo ========================================
-echo Creando carpeta docs...
+echo 3/4 Armando la carpeta docs...
 echo ========================================
 if exist docs rmdir /s /q docs
 mkdir docs
-
-echo Copiando sitios renderizados...
-xcopy /E /I /Y En\_site docs\en
-xcopy /E /I /Y Es\_site docs\es
-xcopy /E /I /Y Pt\_site docs\pt
-
-echo Copiando index.html principal...
-copy index.html docs\
+xcopy /E /I /Y /Q en\_site docs\en >nul
+xcopy /E /I /Y /Q es\_site docs\es >nul
+xcopy /E /I /Y /Q pt\_site docs\pt >nul
+copy /Y index.html docs\ >nul
+echo Listo.
 
 echo.
 echo ========================================
-echo BUILD COMPLETADO!
+echo 4/4 Revisando el sitio...
 echo ========================================
+powershell -NoProfile -ExecutionPolicy Bypass -File tools\check.ps1
+if errorlevel 1 (
+  echo.
+  echo Hay problemas: revisalos antes de hacer push.
+  exit /b 1
+)
+
 echo.
-echo Ahora ejecuta estos comandos:
+echo ========================================
+echo BUILD COMPLETADO
+echo ========================================
+echo Siguiente paso: ejecuta  serve.bat  y mira el sitio en http://localhost:8000
+echo Si todo esta bien:
 echo   git add .
 echo   git commit -m "Update site"
 echo   git push
-echo.
-echo ========================================
