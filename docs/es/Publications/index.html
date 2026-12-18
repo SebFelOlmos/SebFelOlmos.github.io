@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.8.27">
@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6816f4c195451d6f76a62288596d460d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-d66d771e940f28612c6de612286c4278.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.4/all.css" rel="stylesheet">
@@ -61,36 +61,64 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
   }
 }</script>
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    const listingTargetEl = window.document.querySelector('#listing-published .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-title','listing-authors','listing-keywords','listing-year','listing-journal',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-title-sort'] }],
+      valueNames: ['listing-title','listing-author','listing-date','listing-subtitle','listing-image','listing-categories','listing-description','listing-keywords',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: ["listing-title","listing-authors","listing-image","listing-abstract","listing-keywords","listing-year","listing-journal"],
+      searchColumns: ["listing-title","listing-author","listing-date","listing-subtitle","listing-image","listing-categories","listing-description","listing-keywords"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+    window['quarto-listings']['listing-published'] = new List('listing-published', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-preprints .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: [],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-preprints'] = new List('listing-preprints', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -138,7 +166,7 @@ window.Quarto = {
 <meta property="og:site_name" content="Home">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -149,8 +177,8 @@ window.Quarto = {
     <span class="navbar-title">Sebastián Olmos Núñez</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Buscar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -183,12 +211,12 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
+<main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -197,7 +225,7 @@ window.Quarto = {
 
 
 
-<div class="quarto-title-meta column-page">
+<div class="quarto-title-meta">
 
     
   
@@ -209,147 +237,71 @@ window.Quarto = {
 </header>
 
 
+<section id="publicadas" class="level2">
+<h2 class="anchored" data-anchor-id="publicadas">Publicadas</h2>
+<div id="listing-published" class="quarto-listing quarto-listing-container-custom">
 
+<ul class="pub-list">
 
+<li class="pub-item">
+<p class="pub-citation"><span class="pub-authors"><strong class="pub-me">Juan Sebastián Felipe Olmos Núñez</strong>, Cristina Adams, Vitor Hirata Sanches, Fernando Fagundes Ferreira</span> <span class="pub-year">(2026).</span> <span class="pub-title">Agrobiodiversity dynamics in traditional socioecological systems: An agent-based model approach on the role of kinship systems and variety transmission.</span> <em class="pub-journal">People and Nature.</em></p>
+<div class="pub-actions">
 
+<a class="pub-btn" href="https://doi.org/10.1002/pan3.70475" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Publicación</a>
 
-<div class="quarto-listing quarto-listing-container-table" id="listing-listing">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-title-sort" data-direction="asc">
-        Title
-      </option>
-      <option value="listing-authors" data-direction="asc">
-        Authors
-      </option>
-      <option value="listing-keywords" data-direction="asc">
-        Key-words
-      </option>
-      <option value="listing-year" data-direction="asc">
-        Year
-      </option>
-      <option value="listing-journal" data-direction="asc">
-        Journal
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
+<details class="pub-abstract"><summary>Resumen</summary><p>Context: Agrobiodiversity depends on multiple interconnected socioecological processes. The loss of crop diversity represents a critical challenge for global food security and for the resilience and adaptation of small-scale farming communities to climate change. However, the role of kinship and the transmission of variety in the formation of agrobiodiversity have not been systematically addressed. Objectives: Our objective was to examine how kinship and transmission of varieties influence the dynamics of the diversity of cassava (Manihot esculenta) in traditional socioecological systems. Methods: We employed an agent-based model to simulate the vertical diffusion of cassava varieties by considering different postmarital residence norms, variety of transmission rules and two marriage norms (Endogamy and Dual Organization). Results: The model successfully captured the expected loss of diversity over time, while also demonstrating that social norms slow down this process. We further showed that the interaction between postmarital residence rules and variety transmission consistently impacts diversity patterns between groups and clans. Conclusions: By showing how the transmission of varieties' dynamics shapes ecological outcomes, this work underscores the central role of human social institutions in sustaining agrobiodiversity. Moreover, our study highlights the importance of exploring, both ethnographically and theoretically, the complementarities between horizontal and vertical transmission.</p></details>
+
 </div>
-<table class="quarto-listing-table table">
-<thead>
-<tr>
+</li>
 
-<th>
-<a class="sort" data-sort="listing-title-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Title</a>
-</th>
+<li class="pub-item">
+<p class="pub-citation"><span class="pub-authors"><strong class="pub-me">Juan Sebastián Felipe Olmos Núñez</strong>, Marta Zambrano, Pablo Simón Acosta, Tatiana Herrera, Sandra Sofía Restrepo</span> <span class="pub-year">(2026).</span> <span class="pub-title">Cartografías computacionales y mapas corporales.</span> <em class="pub-journal">Maguaré.</em></p>
+<div class="pub-actions">
 
-<th>
-<a class="sort" data-sort="listing-authors" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Authors</a>
-</th>
+<a class="pub-btn" href="https://doi.org/10.15446/mag.v40n1.124930" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Publicación</a>
 
-<th>
-<a class="sort" data-sort="listing-keywords" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Key-words</a>
-</th>
+</div>
+</li>
 
-<th>
-<a class="sort" data-sort="listing-year" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Year</a>
-</th>
+<li class="pub-item">
+<p class="pub-citation"><span class="pub-authors"><strong class="pub-me">Juan Sebastián Felipe Olmos Núñez</strong></span> <span class="pub-year">(2026).</span> <span class="pub-title">Agent-Based Modeling for Archaeology: Simulating the Complexity of Societies.</span> <em class="pub-journal">Maguaré.</em></p>
+<div class="pub-actions">
 
-<th>
-<a class="sort" data-sort="listing-journal" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Journal</a>
-</th>
+<a class="pub-btn" href="https://revistas.unal.edu.co/index.php/maguare/article/view/124931" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Publicación</a>
 
-</tr>
-</thead>
-<tbody class="list">
+</div>
+</li>
 
-<tr data-index="0" data-listing-title-sort="Agrobiodiversity dynamics in traditional socioecological systems: An agent-based model approach on the role of kinship systems and variety transmission">
-<td>
-<a href="https://doi.org/10.1002/pan3.70475" class="title listing-title">Agrobiodiversity dynamics in traditional socioecological systems: An agent-based model approach on the role of kinship systems and variety transmission</a>
-</td>
-<td>
-<span class="listing-authors">Juan Sebastián Felipe Olmos Núñez, Cristina Adams, Vitor Hirata Sanches, Fernando Fagundes Ferreira</span>
-</td>
-<td>
-<span class="listing-keywords">Agent-based model; Agrobiodiversity; Cassava; Kinship systems; Variety transmission</span>
-</td>
-<td>
-<span class="listing-year">2026</span>
-</td>
-<td>
-<span class="listing-journal">People and Nature</span>
-</td>
+<li class="pub-item">
+<p class="pub-citation"><span class="pub-authors"><strong class="pub-me">Juan Sebastián Felipe Olmos Núñez</strong></span> <span class="pub-year">(2020).</span> <span class="pub-title">Entender al “monte”: el brote del diálogo entre la comunidad indígena de San Antonio de Calarma y su entorno.</span> <em class="pub-journal">Maguaré.</em></p>
+<div class="pub-actions">
 
-</tr>
+<a class="pub-btn" href="https://revistas.unal.edu.co/index.php/maguare/article/view/90391" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Publicación</a>
 
-<tr data-index="1" data-listing-title-sort="CARTOGRAFÍAS COMPUTACIONALES Y MAPAS CORPORALES">
-<td>
-<a href="https://doi.org/10.15446/mag.v40n1.124930" class="title listing-title">CARTOGRAFÍAS COMPUTACIONALES Y MAPAS CORPORALES</a>
-</td>
-<td>
-<span class="listing-authors">Juan Sebastián Felipe Olmos Núñez; Marta Zambrano; Pablo Simón Acosta; Tatiana Herrera; Sandra Sofía Restrepo</span>
-</td>
-<td>
-<span class="listing-keywords">Cartography; Anthropology; Interdisciplinary Research; Social Network Analysis</span>
-</td>
-<td>
-<span class="listing-year">2026</span>
-</td>
-<td>
-<span class="listing-journal">Maguaré</span>
-</td>
+<details class="pub-abstract"><summary>Resumen</summary><p>Este artículo se aproxima a la noción de “el monte” de la comunidad indígena pijao del Resguardo de San Antonio de Calarma (Tolima), para dar cuenta de este como un actor, posteriormente como un self —producto del diálogo entre los pijao y su entorno—, y además como un agente no humano que está en relación con humanos. A partir de diferentes relatos, experiencias y cartografías sociales, producto del trabajo de campo, analizo las formas mediante las cuales el monte configura prácticas de acuerdo con la exigencia de ciertas pautas de comportamiento: el proceso de reforestación, la elección de los lugares de cultivo y la obtención de plantas para la medicina tradicional.</p></details>
 
-</tr>
+</div>
+</li>
 
-<tr data-index="2" data-listing-title-sort="Agent-based Modeling for Archaeology. Simulating the Complexity of Societies">
-<td>
-<a href="https://revistas.unal.edu.co/index.php/maguare/article/view/124931" class="title listing-title">Agent-based Modeling for Archaeology. Simulating the Complexity of Societies</a>
-</td>
-<td>
-<span class="listing-authors">Juan Sebastián Felipe Olmos Núñez</span>
-</td>
-<td>
-<span class="listing-keywords">Archaeology; Anthropology; Agent-based modeling; Multiagent systems; Social Structure</span>
-</td>
-<td>
-<span class="listing-year">2026</span>
-</td>
-<td>
-<span class="listing-journal">Maguaré</span>
-</td>
+</ul>
 
-</tr>
+<div class="listing-no-matching d-none">No hay resultados</div>
+</div>
+</section>
+<section id="preprints" class="level2">
+<h2 class="anchored" data-anchor-id="preprints">Preprints</h2>
+<div id="listing-preprints" class="quarto-listing quarto-listing-container-custom">
 
-<tr data-index="3" data-listing-title-sort="Entender al “monte”. el brote del diálogo entre la comunidad indígena de San Antonio de Calarma y su entorno">
-<td>
-<a href="https://dialnet.unirioja.es/servlet/articulo?codigo=8081849" class="title listing-title">Entender al “monte”. el brote del diálogo entre la comunidad indígena de San Antonio de Calarma y su entorno</a>
-</td>
-<td>
-<span class="listing-authors">Juan Sebastián Felipe Olmos Núñez</span>
-</td>
-<td>
-<span class="listing-keywords">“El monte” (the Wilderness), environment, human and non-human Dialogue, Pijao, San Antonio de Calarma Reservation, territory, Tolima</span>
-</td>
-<td>
-<span class="listing-year">2020</span>
-</td>
-<td>
-<span class="listing-journal">Maguaré</span>
-</td>
+<p class="pub-empty">No hay preprints por el momento.</p>
 
-</tr>
+<div class="listing-no-matching d-none">No hay resultados</div>
+</div>
 
-</tbody>
-</table>
-<div class="listing-no-matching d-none">No matching items</div>
-</div></main> <!-- /main -->
+
+
+</section>
+
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -375,12 +327,12 @@ window.Quarto = {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiado");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiado");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",

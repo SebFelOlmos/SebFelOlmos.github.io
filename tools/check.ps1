@@ -38,6 +38,9 @@ foreach ($f in $htmlFiles) {
     $name = Rel $f.FullName
 
     if ($html -match '\{\{<') { $errors.Add("${name}: a {{< shortcode >}} was not processed (typo in an icon or shortcode?)") }
+    if ($html -match '(?s)<pre[^>]*>\s*<code[^>]*>[^<]*&lt;/?(a|div|p|li|ul|span|details)\b') {
+        $errors.Add("${name}: HTML is shown as code on the page (indented HTML in a page or listing template?)")
+    }
 
     foreach ($m in $linkRx.Matches($html)) {
         $url = [Net.WebUtility]::HtmlDecode($m.Groups[1].Value).Trim()

@@ -4,6 +4,8 @@ project:
     - images
 
 # Footer, theme, colors and fonts live in shared/_common.yml (copied here by build.bat)
+lang: pt
+
 metadata-files:
   - _common.yml
 

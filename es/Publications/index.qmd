@@ -1,19 +1,33 @@
 ---
 title: Publicaciones
-format: 
-  html: 
-    page-layout: full
-listing: 
+page-layout: article
+listing:
+  - id: published
     contents: publications.yml
-    type: table
-    sort: "year desc"
-    max-description-length: 100
-    fields: [title, authors, keywords, year, journal]
-    field-display-names: 
-      title: Title
-      authors: Authors
-      keywords: Key-words
-      year: Year
-      journal: Journal
-page-layout: full
+    template: citations.ejs
+    sort: "date desc"
+    date-format: "YYYY"
+    template-params:
+      abstract: "Resumen"
+      link: "Publicación"
+      empty: "No hay preprints por el momento."
+  - id: preprints
+    contents: preprints.yml
+    template: citations.ejs
+    sort: "date desc"
+    date-format: "YYYY"
+    template-params:
+      abstract: "Resumen"
+      link: "Publicación"
+      empty: "No hay preprints por el momento."
 ---
+
+## Publicadas
+
+::: {#published}
+:::
+
+## Preprints
+
+::: {#preprints}
+:::

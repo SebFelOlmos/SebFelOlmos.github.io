@@ -57,3 +57,98 @@ h2,
 h3 {
     color: #3a3a3a;
 }
+/* ---------- Publications: compact citation list ---------- */
+.pub-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0.5rem 0 2.5rem;
+}
+
+.pub-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid #e6dfd0;
+}
+
+.pub-citation {
+    margin-bottom: 0.45rem;
+    line-height: 1.5;
+}
+
+.pub-me {
+    font-weight: 700;
+}
+
+.pub-title {
+    color: #2a2a2a;
+}
+
+.pub-journal {
+    color: #6b6b6b;
+}
+
+.pub-actions {
+    display: flow-root; /* contains the floated button */
+}
+
+.pub-btn,
+.pub-abstract > summary {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.03em;
+    padding: 0.15rem 0.75rem;
+    border-radius: 999px;
+    border: 1px solid #984f3f;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+.pub-btn {
+    float: left; /* the Abstract toggle sits beside it; the opened text goes below */
+    margin-right: 0.6rem;
+    background: #984f3f;
+    color: #ffffff !important;
+    text-decoration: none;
+
+    &:hover {
+        background: #a86b5b;
+        border-color: #a86b5b;
+    }
+}
+
+/* Second accent: sage green, used for the Abstract toggle */
+$sage: #6b7f5e;
+$sage-light: #e9eee4;
+
+.pub-abstract {
+    > summary {
+        list-style: none;
+        color: $sage;
+        border-color: $sage;
+        background: transparent;
+        width: max-content;
+
+        &::-webkit-details-marker { display: none; }
+        &::after { content: " ▸"; }
+        &:hover { background: $sage-light; }
+    }
+
+    &[open] > summary {
+        background: $sage;
+        color: #ffffff;
+        &::after { content: " ▾"; }
+    }
+
+    > p {
+        clear: left;
+        margin: 0.7rem 0 0;
+        font-size: 0.95rem;
+        color: #4a4a4a;
+        border-left: 3px solid $sage;
+        padding-left: 0.9rem;
+    }
+}
+
+.pub-empty {
+    color: #7a7a7a;
+    font-style: italic;
+}

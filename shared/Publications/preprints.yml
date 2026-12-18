@@ -1,0 +1,16 @@
+# PREPRINTS and working papers, shared by all three languages ("Preprints" section).
+# Same fields as publications.yml. Use the repository as subtitle (SocArXiv, OSF, arXiv...).
+# When a preprint is published: move its entry to publications.yml and update path/subtitle.
+#
+# Example:
+# - title: My preprint title
+#   author: Juan Sebastián Felipe Olmos Núñez, Co-author
+#   path: https://osf.io/preprints/socarxiv/xxxxx
+#   date: 2027-03-01
+#   subtitle: SocArXiv
+#   categories: [Preprint, Agent-based modeling]
+#   description: Abstract...
+#
+# The [] below means "no preprints right now": delete it when you add the first entry.
+
+[]

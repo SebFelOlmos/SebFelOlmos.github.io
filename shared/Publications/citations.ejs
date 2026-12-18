@@ -1,0 +1,38 @@
+<%
+// Compact citation list for the Publications page (shared by en/es/pt).
+// Lodash templates: the equals-sign tag inserts raw HTML, the minus-sign tag escapes it.
+// Labels come from "template-params" in each language's Publications/index.qmd.
+// Output is wrapped in a raw-HTML block so Quarto doesn't read it as Markdown.
+const p = (typeof templateParams !== 'undefined' && templateParams) ? templateParams : {};
+const me = p.me || 'Juan Sebastián Felipe Olmos Núñez';
+const esc = (s) => String(s == null ? '' : s)
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const text = (s) => String(s == null ? '' : s).replace(/<[^>]+>/g, '');
+%>
+```{=html}
+<% if (items.length === 0) { %>
+<p class="pub-empty"><%- p.empty || 'Nothing here yet.' %></p>
+<% } else { %>
+<ul class="pub-list">
+<% for (const item of items) {
+const authorList = Array.isArray(item.author) ? item.author.join(', ') : text(item.author);
+const authors = esc(authorList).split(esc(me)).join('<strong class="pub-me">' + esc(me) + '</strong>');
+const type = (Array.isArray(item.categories) && item.categories.length) ? String(item.categories[0]) : '';
+const icon = /chapter|book$/i.test(type) ? 'fa-book-open' : 'fa-file-lines';
+const title = text(item.title).replace(/[.\s]+$/, '');
+%>
+<li class="pub-item">
+<p class="pub-citation"><span class="pub-authors"><%= authors %></span> <span class="pub-year">(<%- item.date %>).</span> <span class="pub-title"><%- title %>.</span><% if (item.subtitle) { %> <em class="pub-journal"><%- text(item.subtitle) %>.</em><% } %></p>
+<div class="pub-actions">
+<% if (item.path) { %>
+<a class="pub-btn" href="<%- item.path %>" target="_blank" rel="noopener"><i class="fa-solid <%- icon %>" aria-hidden="true"></i> <%- p.link || 'Publication' %></a>
+<% } %>
+<% if (item.description) { %>
+<details class="pub-abstract"><summary><%- p.abstract || 'Abstract' %></summary><p><%- text(item.description) %></p></details>
+<% } %>
+</div>
+</li>
+<% } %>
+</ul>
+<% } %>
+```
