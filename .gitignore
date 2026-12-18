@@ -4,6 +4,9 @@
 **/_site/
 **/listings.json
 **/search.json
+# ...but the published site needs them (site search, listings)
+!docs/**/listings.json
+!docs/**/search.json
 
 # Sistema operativo
 .DS_Store

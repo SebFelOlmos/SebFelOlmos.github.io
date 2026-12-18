@@ -1,0 +1,81 @@
+---
+title: Investigación
+page-layout: full
+toc: true
+toc-location: left
+---
+
+# Diversidad de la yuca y antropología
+
+Investigo cuál es el efecto de las variables sociales en la diversidad de variedades de algunas especies. Específicamente, estudié el efecto del parentesco (reglas de casamiento y reglas de residencia poscasamiento) y la herencia de variedades en la diversidad de la yuca. Para esto recolectamos datos de diferentes trabajos de campo y modelamos este comportamiento.
+
+::: {style="text-align: center;"}
+
+![](../images/mestrado_modelo.png){width=50%}
+
+*Simulación de la herencia de variedades de yuca con diferentes reglas.*
+
+Fuente: autor
+
+:::
+
+::: {style="text-align: center;"}
+
+![](../images/mestrado_revision.jpg){width=75%}
+
+*Revisión sobre la diversidad de yuca en comunidades tradicionales. (a) Distribución geográfica. (b) Principales comunidades.*  
+
+Fuente: autor
+
+:::
+
+Actualmente estamos publicando los resultados de la investigación y nuestro objetivo es profundizar en el área con protocolos de colecta de datos. Esta investigación está vinculada a mi proyecto de Maestría en el programa de [Modelagem de Sistemas Complexos](https://www5.each.usp.br/mestrado-academico-em-modelagem-de-sistemas-complexos/) de la USP y al [Grupo de Pesquisa em Governança Florestal](https://sites.usp.br/governancaflorestal/ggf/). Este trabajo conjunto ha sido posible gracias a la colaboración de [Cristina Adams](https://scholar.google.com/citations?user=Oa4Az7EAAAAJ&hl=en), [Fernando Fagundes Ferreira](https://scholar.google.com/citations?user=AqhaAmQAAAAJ&hl=pt-BR) y [Vitor Hirata Sanches](https://scholar.google.com/citations?hl=pt-BR&user=JQXbMwIAAAAJ&view_op=list_works&sortby=pubdate). 
+
+# Organización social, cooperación y arqueología
+
+Nuestro interés es profundizar en las dinámicas sociales que podrían explicar la infraestructura indígena en el sudoeste amazónico. Aunque es imposible saber con certeza cuáles fueron las dinámicas, el objetivo de esta investigación es probar diferentes hipótesis sobre cooperación social que podrían, en ese contexto ambiental, movilizar el capital humano suficiente para producir infraestructura como sambaquis, montículos de tierra o tierra preta. 
+
+::: {style="text-align: center;"}
+
+![](../images/montculos_llanos.png){width=75%}
+
+*Distribución de los montículos de tierra en Llanos de Mojos, Bolivia*  
+
+Fuente: Lombardo et al. 2025
+
+:::
+
+
+Esta investigación está enmarcada en mi doctorado en arqueología, en el programa del [Museo de Arqueologia e Etnologia](https://sites.usp.br/ppgarqmae/) de la USP y a mi vinculación al [laboratorio de Arqueologia dos Trópicos](https://sites.usp.br/arqueotrop/). Mi investigación de doctorado está siendo orientada por [Eduardo Góes Neves](https://scholar.google.com/citations?user=bH-u6BAAAAAJ&hl=en).
+
+# Migración por cambio climático
+
+En el contexto del cambio climático, decidimos investigar a qué lugares las familias se irían en caso de inundación del litoral colombiano. Utilizando un modelo basado en agentes, simulamos diferentes patrones de migración dentro de Cartagena, Colombia. En este trabajo consideramos únicamente el grupo socioeconómico (una variable similar al estrato socioeconómico) y la disponibilidad de infraestructura en la ciudad.
+
+::: {style="text-align: center;"}
+
+![](../images/modelo_migracion.png){width=75%}
+
+*Modelo sobre migración por cambio climático*  
+
+Fuente: autor
+
+:::
+
+Esta investigación se realizó durante el 2025, en el contexto de las investigaciones realizadas por la línea de investigación de Territorio y Cambio Climático de la [Dirección de Investigación y Prospectiva](https://www.igac.gov.co/el-igac/areas-estrategicas/direccion-de-investigacion-y-prospectiva) del IGAC. En el grupo de trabajo participé, entre otros investigadores, junto a [Cristian Cruz Rodriguez](https://scholar.google.com/citations?user=xVuQFJYAAAAJ&hl=es). Los resultados están siendo publicados.
+
+# Desarrollo de habilidades motoras e interacciones en aulas de clase
+
+Esta investigación busca simular la interacción de niños durante las clases de educación física. Para esto, está siendo desarrollado un modelo basado en agentes que simula diferentes dinámicas de interacción influenciadas por variables como el género y las habilidades motoras. 
+
+::: {style="text-align: center;"}
+
+![](../images/criancas.png){width=75%}
+
+*Modelo sobre interacción de niños*  
+
+Fuente: autor
+
+:::
+
+Este trabajo está en curso. Esta investigación se enmarca en las iniciativas del [Grupo de Estudo, Aplicação e Pesquisa em Avaliação Motora (GEAPAM)](https://www.instagram.com/geapam_/?st_source=ai_overview) de la Universidade Regional do Cariri (URCA) liderado por [Paulo Felipe Ribeiro Bandeira](https://scholar.google.com/citations?user=CQ6ZLMwAAAAJ&hl=pt-BR).

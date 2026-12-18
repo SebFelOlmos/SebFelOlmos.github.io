@@ -1,0 +1,81 @@
+---
+title: Research
+page-layout: full
+toc: true
+toc-location: left
+---
+
+# Cassava diversity and anthropology
+
+I study how social variables affect the diversity of varieties in some species. Specifically, I studied the effect of kinship (marriage rules and post-marital residence rules) and the inheritance of varieties on cassava diversity. To do so, we gathered data from different fieldwork projects and modeled this behavior.
+
+::: {style="text-align: center;"}
+
+![](../images/mestrado_modelo.png){width=50%}
+
+*Simulation of cassava variety inheritance under different rules.*
+
+Source: author
+
+:::
+
+::: {style="text-align: center;"}
+
+![](../images/mestrado_revision.jpg){width=75%}
+
+*Review of cassava diversity in traditional communities. (a) Geographic distribution. (b) Main communities.*
+
+Source: author
+
+:::
+
+We are currently publishing the results of this research, and our goal is to go deeper into the field with data collection protocols. This research is part of my Master's project in the [Complex Systems Modeling](https://www5.each.usp.br/mestrado-academico-em-modelagem-de-sistemas-complexos/) program at the University of São Paulo (USP) and is linked to the [Forest Governance Research Group](https://sites.usp.br/governancaflorestal/ggf/). This joint work was made possible through the collaboration of [Cristina Adams](https://scholar.google.com/citations?user=Oa4Az7EAAAAJ&hl=en), [Fernando Fagundes Ferreira](https://scholar.google.com/citations?user=AqhaAmQAAAAJ&hl=pt-BR) and [Vitor Hirata Sanches](https://scholar.google.com/citations?hl=pt-BR&user=JQXbMwIAAAAJ&view_op=list_works&sortby=pubdate).
+
+# Social organization, cooperation and archaeology
+
+We are interested in the social dynamics that could explain Indigenous infrastructure in southwestern Amazonia. Although it is impossible to know with certainty what those dynamics were, this research aims to test different hypotheses about social cooperation that could, in that environmental context, mobilize enough human capital to build infrastructure such as shell mounds (sambaquis), earthen mounds or Amazonian dark earth (terra preta).
+
+::: {style="text-align: center;"}
+
+![](../images/montculos_llanos.png){width=75%}
+
+*Distribution of earthen mounds in the Llanos de Mojos, Bolivia*
+
+Source: Lombardo et al. 2025
+
+:::
+
+
+This research is part of my PhD in archaeology, in the graduate program of the [Museum of Archaeology and Ethnology](https://sites.usp.br/ppgarqmae/) at USP, and of my affiliation with the [Laboratory of Tropical Archaeology](https://sites.usp.br/arqueotrop/). My doctoral research is supervised by [Eduardo Góes Neves](https://scholar.google.com/citations?user=bH-u6BAAAAAJ&hl=en).
+
+# Climate change migration
+
+In the context of climate change, we investigated where families would go if the Colombian coast were flooded. Using an agent-based model, we simulated different migration patterns within Cartagena, Colombia. In this work we considered only socioeconomic group (a variable similar to Colombia's socioeconomic strata) and the availability of infrastructure in the city.
+
+::: {style="text-align: center;"}
+
+![](../images/modelo_migracion.png){width=75%}
+
+*Model of climate change migration*
+
+Source: author
+
+:::
+
+This research was carried out in 2025 as part of the Territory and Climate Change research line of the [Directorate of Research and Foresight](https://www.igac.gov.co/el-igac/areas-estrategicas/direccion-de-investigacion-y-prospectiva) at IGAC (Colombia's Geographic Institute Agustín Codazzi). In the working group I collaborated with, among other researchers, [Cristian Cruz Rodriguez](https://scholar.google.com/citations?user=xVuQFJYAAAAJ&hl=es). The results are being published.
+
+# Motor skill development and classroom interactions
+
+This research seeks to simulate children's interactions during physical education classes. To this end, we are developing an agent-based model that simulates different interaction dynamics influenced by variables such as gender and motor skills.
+
+::: {style="text-align: center;"}
+
+![](../images/criancas.png){width=75%}
+
+*Model of children's interactions*
+
+Source: author
+
+:::
+
+This work is ongoing. It is part of the initiatives of the [Group for Study, Application and Research in Motor Assessment (GEAPAM)](https://www.instagram.com/geapam_/?st_source=ai_overview) at the Regional University of Cariri (URCA), led by [Paulo Felipe Ribeiro Bandeira](https://scholar.google.com/citations?user=CQ6ZLMwAAAAJ&hl=pt-BR).
