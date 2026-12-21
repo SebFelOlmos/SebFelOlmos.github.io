@@ -17,7 +17,7 @@ I am interested in the intersections between **human ecology, cooperation, and s
 
 [More about me →](about.qmd){.btn .btn-primary}
 
-This is the English version of the site... [Pero tambipen está en español!](../es/index.html) [E em português!](../pt/index.html)
+This is the English version of the site... [¡Pero también está en español!](../es/index.html) [E em português!](../pt/index.html)
 
 :::
 

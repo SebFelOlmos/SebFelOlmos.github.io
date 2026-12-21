@@ -29,7 +29,7 @@ Source: author
 
 :::
 
-We are currently publishing the results of this research, and our goal is to go deeper into the field with data collection protocols. This research is part of my Master's project in the [Complex Systems Modeling](https://www5.each.usp.br/mestrado-academico-em-modelagem-de-sistemas-complexos/) program at the University of São Paulo (USP) and is linked to the [Forest Governance Research Group](https://sites.usp.br/governancaflorestal/ggf/). This joint work was made possible through the collaboration of [Cristina Adams](https://scholar.google.com/citations?user=Oa4Az7EAAAAJ&hl=en), [Fernando Fagundes Ferreira](https://scholar.google.com/citations?user=AqhaAmQAAAAJ&hl=pt-BR) and [Vitor Hirata Sanches](https://scholar.google.com/citations?hl=pt-BR&user=JQXbMwIAAAAJ&view_op=list_works&sortby=pubdate).
+We are currently publishing the results of this research, and our goal is to go deeper into the field with data collection protocols. This research is part of my Master's project in the [Complex Systems Modeling](https://www5.each.usp.br/mestrado-academico-em-modelagem-de-sistemas-complexos/) program at the University of São Paulo (USP) and is linked to the [Forest Governance Research Group](https://sites.usp.br/governancaflorestal/ggf/). This joint work was made possible through the collaboration of [Cristina Adams](https://uspaberta.ime.usp.br/docentes/7325616838190292), [Fernando Fagundes Ferreira](https://uspaberta.ime.usp.br/docentes/5515216429938578) and [Vitor Hirata Sanches](https://vitorhirata.com/).
 
 # Social organization, cooperation and archaeology
 
@@ -46,7 +46,7 @@ Source: Lombardo et al. 2025
 :::
 
 
-This research is part of my PhD in archaeology, in the graduate program of the [Museum of Archaeology and Ethnology](https://sites.usp.br/ppgarqmae/) at USP, and of my affiliation with the [Laboratory of Tropical Archaeology](https://sites.usp.br/arqueotrop/). My doctoral research is supervised by [Eduardo Góes Neves](https://scholar.google.com/citations?user=bH-u6BAAAAAJ&hl=en).
+This research is part of my PhD in archaeology, in the graduate program of the [Museum of Archaeology and Ethnology](https://sites.usp.br/ppgarqmae/) at USP, and of my affiliation with the [Laboratory of Tropical Archaeology](https://sites.usp.br/arqueotrop/). My doctoral research is supervised by [Eduardo Góes Neves](https://uspaberta.ime.usp.br/docentes/5240677783760196).
 
 # Climate change migration
 
@@ -62,7 +62,7 @@ Source: author
 
 :::
 
-This research was carried out in 2025 as part of the Territory and Climate Change research line of the [Directorate of Research and Foresight](https://www.igac.gov.co/el-igac/areas-estrategicas/direccion-de-investigacion-y-prospectiva) at IGAC (Colombia's Geographic Institute Agustín Codazzi). In the working group I collaborated with, among other researchers, [Cristian Cruz Rodriguez](https://scholar.google.com/citations?user=xVuQFJYAAAAJ&hl=es). The results are being published.
+This research was carried out in 2025 as part of the Territory and Climate Change research line of the [Directorate of Research and Foresight](https://www.igac.gov.co/el-igac/areas-estrategicas/direccion-de-investigacion-y-prospectiva) at IGAC (Colombia's Geographic Institute Agustín Codazzi). In the working group I collaborated with, among other researchers, [Cristian Cruz Rodriguez](https://www.researchgate.net/profile/Cristian-Cruz-Rodriguez). The results are being published.
 
 # Motor skill development and classroom interactions
 
@@ -78,4 +78,4 @@ Source: author
 
 :::
 
-This work is ongoing. It is part of the initiatives of the [Group for Study, Application and Research in Motor Assessment (GEAPAM)](https://www.instagram.com/geapam_/?st_source=ai_overview) at the Regional University of Cariri (URCA), led by [Paulo Felipe Ribeiro Bandeira](https://scholar.google.com/citations?user=CQ6ZLMwAAAAJ&hl=pt-BR).
+This work is ongoing. It is part of the initiatives of the [Group for Study, Application and Research in Motor Assessment (GEAPAM)](https://www.instagram.com/geapam_/?st_source=ai_overview) at the Regional University of Cariri (URCA), led by [Paulo Felipe Ribeiro Bandeira](https://loop.frontiersin.org/people/705171/overview).

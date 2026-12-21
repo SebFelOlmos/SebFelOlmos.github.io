@@ -6,7 +6,7 @@ website:
   open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
   page-footer:
     left: >-
-      &#169; 2025 Sebastián Olmos &#8729; Made with [Quarto](https://quarto.org)
+      &#169; 2027 Sebastián Olmos &#8729; Made with [Quarto](https://quarto.org)
     center: |
       <a class="link-dark me-1" href="https://github.com/SebFelOlmos" title="GitHub" target="_blank" rel="noopener"> {{< fa brands github >}}</a>
       <a class="link-dark me-1" href="https://x.com/SebFelOlmos" title="Twitter" target="_blank" rel="noopener">{{< fa brands twitter >}}</a>

@@ -15,9 +15,9 @@ format:
 
 Estoy interesado en la intersección entre **ecología humana, cooperación y complejidad social** combinando etnografía, arqueología y modelado! 
 
-[Más sobre mi →](about.qmd){.btn .btn-primary}
+[Más sobre mí →](about.qmd){.btn .btn-primary}
 
-Esta es la versión en español de la pagina... [Mas aqui está em portugues](../pt/index.html) [And in english!](../en/index.html)
+Esta es la versión en español de la página... [Mas aqui está em português!](../pt/index.html) [And in english!](../en/index.html)
 
 :::
 

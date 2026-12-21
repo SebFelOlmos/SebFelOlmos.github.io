@@ -1,0 +1,9 @@
+---
+title: "Enseñanza"
+---
+
+::: {.callout-note appearance="simple" icon=false}
+## 🚧 **¡En construcción!** 👷🛠️
+
+Estoy preparando esta sección... ¡vuelve pronto! ☕✨
+:::

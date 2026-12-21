@@ -29,7 +29,7 @@ Fuente: autor
 
 :::
 
-Actualmente estamos publicando los resultados de la investigación y nuestro objetivo es profundizar en el área con protocolos de colecta de datos. Esta investigación está vinculada a mi proyecto de Maestría en el programa de [Modelagem de Sistemas Complexos](https://www5.each.usp.br/mestrado-academico-em-modelagem-de-sistemas-complexos/) de la USP y al [Grupo de Pesquisa em Governança Florestal](https://sites.usp.br/governancaflorestal/ggf/). Este trabajo conjunto ha sido posible gracias a la colaboración de [Cristina Adams](https://scholar.google.com/citations?user=Oa4Az7EAAAAJ&hl=en), [Fernando Fagundes Ferreira](https://scholar.google.com/citations?user=AqhaAmQAAAAJ&hl=pt-BR) y [Vitor Hirata Sanches](https://scholar.google.com/citations?hl=pt-BR&user=JQXbMwIAAAAJ&view_op=list_works&sortby=pubdate). 
+Actualmente estamos publicando los resultados de la investigación y nuestro objetivo es profundizar en el área con protocolos de colecta de datos. Esta investigación está vinculada a mi proyecto de Maestría en el programa de [Modelagem de Sistemas Complexos](https://www5.each.usp.br/mestrado-academico-em-modelagem-de-sistemas-complexos/) de la USP y al [Grupo de Pesquisa em Governança Florestal](https://sites.usp.br/governancaflorestal/ggf/). Este trabajo conjunto ha sido posible gracias a la colaboración de [Cristina Adams](https://uspaberta.ime.usp.br/docentes/7325616838190292), [Fernando Fagundes Ferreira](https://uspaberta.ime.usp.br/docentes/5515216429938578) y [Vitor Hirata Sanches](https://vitorhirata.com/). 
 
 # Organización social, cooperación y arqueología
 
@@ -46,7 +46,7 @@ Fuente: Lombardo et al. 2025
 :::
 
 
-Esta investigación está enmarcada en mi doctorado en arqueología, en el programa del [Museo de Arqueologia e Etnologia](https://sites.usp.br/ppgarqmae/) de la USP y a mi vinculación al [laboratorio de Arqueologia dos Trópicos](https://sites.usp.br/arqueotrop/). Mi investigación de doctorado está siendo orientada por [Eduardo Góes Neves](https://scholar.google.com/citations?user=bH-u6BAAAAAJ&hl=en).
+Esta investigación está enmarcada en mi doctorado en arqueología, en el programa del [Museo de Arqueologia e Etnologia](https://sites.usp.br/ppgarqmae/) de la USP y a mi vinculación al [laboratorio de Arqueologia dos Trópicos](https://sites.usp.br/arqueotrop/). Mi investigación de doctorado está siendo orientada por [Eduardo Góes Neves](https://uspaberta.ime.usp.br/docentes/5240677783760196).
 
 # Migración por cambio climático
 
@@ -62,7 +62,7 @@ Fuente: autor
 
 :::
 
-Esta investigación se realizó durante el 2025, en el contexto de las investigaciones realizadas por la línea de investigación de Territorio y Cambio Climático de la [Dirección de Investigación y Prospectiva](https://www.igac.gov.co/el-igac/areas-estrategicas/direccion-de-investigacion-y-prospectiva) del IGAC. En el grupo de trabajo participé, entre otros investigadores, junto a [Cristian Cruz Rodriguez](https://scholar.google.com/citations?user=xVuQFJYAAAAJ&hl=es). Los resultados están siendo publicados.
+Esta investigación se realizó durante el 2025, en el contexto de las investigaciones realizadas por la línea de investigación de Territorio y Cambio Climático de la [Dirección de Investigación y Prospectiva](https://www.igac.gov.co/el-igac/areas-estrategicas/direccion-de-investigacion-y-prospectiva) del IGAC. En el grupo de trabajo participé, entre otros investigadores, junto a [Cristian Cruz Rodriguez](https://www.researchgate.net/profile/Cristian-Cruz-Rodriguez). Los resultados están siendo publicados.
 
 # Desarrollo de habilidades motoras e interacciones en aulas de clase
 
@@ -78,4 +78,4 @@ Fuente: autor
 
 :::
 
-Este trabajo está en curso. Esta investigación se enmarca en las iniciativas del [Grupo de Estudo, Aplicação e Pesquisa em Avaliação Motora (GEAPAM)](https://www.instagram.com/geapam_/?st_source=ai_overview) de la Universidade Regional do Cariri (URCA) liderado por [Paulo Felipe Ribeiro Bandeira](https://scholar.google.com/citations?user=CQ6ZLMwAAAAJ&hl=pt-BR).
+Este trabajo está en curso. Esta investigación se enmarca en las iniciativas del [Grupo de Estudo, Aplicação e Pesquisa em Avaliação Motora (GEAPAM)](https://www.instagram.com/geapam_/?st_source=ai_overview) de la Universidade Regional do Cariri (URCA) liderado por [Paulo Felipe Ribeiro Bandeira](https://loop.frontiersin.org/people/705171/overview).

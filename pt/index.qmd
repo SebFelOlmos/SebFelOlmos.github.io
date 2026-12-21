@@ -17,7 +17,7 @@ Tenho interesse nas interseções entre **ecologia humana, cooperação e comple
 
 [Mais sobre mim →](about.qmd){.btn .btn-primary}
 
-Esta é a versão em Portugues do site... [But here we have it in english!](../en/index.html) [Y en español!](../es/index.html)
+Esta é a versão em português do site... [But here we have it in english!](../en/index.html) [Y en español!](../es/index.html)
 
 :::
 
